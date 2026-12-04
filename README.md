@@ -7,7 +7,7 @@
                                                 
 </pre>
 
-### Reach me here via PM on GitHub 
+### [Portfolio](https://siderilla.github.io/portfolio) · Reach me here via PM on GitHub 
 
 - Currently studying to become a **Full-Stack Developer**  
 - Strong background in **graphic design** and creativity  
@@ -15,6 +15,10 @@
 - Love experimenting with **tech + art** (games, interactive apps, creative coding)
 
 ### Projects
+[**RefundManager**](https://refund-manager-bz28.netlify.app/) — full-stack refund tracker · Angular + ASP.NET Core + PostgreSQL
+
+[**UNI-BITE**](https://siderilla.github.io/unibite_js13k_jam/) — pixel-art candy run, js13kGames 2026 entry · vanilla JS + HTML5 Canvas, 13kb or bust
+
 [**Before I Go**](https://siderilla.itch.io/beforeigo) — narrative puzzle game, GMTK Game Jam 2026 · vanilla JS + HTML5 Canvas, pixel art and original soundtrack
 
 ### Languages
